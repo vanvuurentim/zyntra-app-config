@@ -1,4 +1,4 @@
 {
-  "gapSeconds": 240,
-  "breakSeconds": 240
+  "breakClicks": 50,
+  "afterSolveGapSeconds": 100
 }
